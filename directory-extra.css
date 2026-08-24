@@ -1,0 +1,15 @@
+.directory-info .directory-tags { margin-bottom: 7px; }
+.directory-info .directory-bio {
+  color: #eee2ef;
+  font-size: 11px;
+  line-height: 1.45;
+  margin: 0 0 13px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (max-width: 520px) {
+  .directory-card { min-height: 560px; }
+}
